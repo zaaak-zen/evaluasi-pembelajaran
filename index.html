@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>evaluasi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="logo">evaluasi</div><div class="row"><div class="badge">🔒 kelompok 5</div><button class="mus" id="mus" aria-label="Musik latar">🔇</button></div></header>
+<main>
+  <section id="v-send">
+    <div class="ngl">
+      <div class="nh">
+        <div class="av av-head">🤫</div>
+        <div class="grow"><b>Anonim</b></div>
+      </div>
+      <div class="nb">
+        <h2>evaluasi web kami</h2>
+        <p class="sub">nilai website <a href="https://teach.my.id" target="_blank" rel="noopener noreferrer">teach.my.id</a> tanpa ketahuan siapa kamu</p>
+        <div id="qs"></div>
+        <textarea id="cm" maxlength="300" placeholder="tulis saran atau kritik kamu..."></textarea>
+        <button class="send" id="send">Kirim!</button>
+      </div>
+    </div>
+    <p class="safe">🔒 no login bosqu</p>
+  </section>
+
+  <section id="v-feed" hidden>
+    <div class="insight">
+      <div class="big"><div class="e" id="oe">🤔</div><div><div class="n" id="on">-</div><small class="oc" id="oc">belum ada evaluasi</small></div></div>
+      <div id="bars"></div>
+    </div>
+    <div id="feed"></div>
+    
+  </section>
+</main>
+
+<nav class="tabs">
+  <button class="on" data-v="send"><span>✉️</span>Kirim</button>
+  <button data-v="feed"><span>📊</span>Hasil</button>
+</nav>
+<div id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
